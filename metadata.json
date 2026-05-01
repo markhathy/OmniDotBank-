@@ -1,0 +1,8 @@
+{
+  "name": "OmniDotBank",
+  "description": "Functional banking simulation for Nigeria with QR-coded payment proofs, transfers, bills, and savings.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
